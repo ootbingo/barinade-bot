@@ -5,7 +5,7 @@ import java.util.*
 
 plugins {
 
-  val kotlinVersion = "2.4.21"
+  val kotlinVersion = "2.5.0"
 
   java
   id("org.springframework.boot") version "3.5.16"
